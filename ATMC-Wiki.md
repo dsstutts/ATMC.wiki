@@ -31,5 +31,7 @@ ATMC supports the following commands entered at the Arduino input command line:
 +  gp#i#d# -- Set PID gains, where # denotes floating point numbers.
   Note that while you may set one or two at a time, you must enter the PID gains and times in order!
   W#### -- Simultaneously set duty cycle and log data, where #### represents the duty cycle from 0 to 1023.
-  Z -- Not implemented.
++ z -- Monitor data by printing to the serial monitor -- toggle logic.
++ W#### -- Simultaneously set duty cycle and log data, where #### represents the
+duty cycle from 0 to 1023.\r\n"
 
